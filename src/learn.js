@@ -642,19 +642,10 @@ function renderModal() {
     }
 
     // ---------- How + Code + Tip ----------
-    content = `
-      <p class="mb-4">
-        ${t(cur + "_how")}
-      </p>
-
-      <pre class="rounded-xl bg-black/50 border border-white/10 p-4 text-sm overflow-x-auto text-emerald-300"><code>${esc(CODE[cur])}</code></pre>
-
-      <div class="mt-4 rounded-lg bg-warning/10 border border-warning/30 p-3 text-sm">
-        💡 <b>${t("tip")}:</b>
-        ${t(cur + "_tip")}
-      </div>
-
-      ${resLink}`;
+  content = `<p class="mb-4">${t(cur + "_how")}</p>
+  <pre class="rounded-xl bg-black/50 border border-white/10 p-4 text-sm overflow-x-auto text-emerald-300"><code>${esc(CODE[cur])}</code></pre>
+  ${cur !== "qdrant" ? `<div class="mt-4 rounded-lg bg-warning/10 border border-warning/30 p-3 text-sm">💡 <b>${t("tip")}:</b> ${t(cur + "_tip")}</div>` : ""}
+  ${resLink}`;
   }
 
   // ---------- Render modal ----------
