@@ -12,7 +12,7 @@ const topics = [
   { key: "rerank", icon: "🏅" },
   { key: "cite", icon: "🔗" },
   { key: "langchain", icon: "⛓️" },
-  { key: "pipeline", icon: "🚀" },
+  { key: "pipeline" },
 ];
 
 const stepKeys = ["why", "what", "try", "how"];
